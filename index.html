@@ -435,9 +435,9 @@ body{line-height:24px}
 .hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .hero .ais-bar{position:relative;max-width:912px;margin:20px auto 0;text-align:left}
 .hero .ais-bar .searchwrap{margin-top:0}
-.ais-answer{position:relative;z-index:0;margin-top:-132px;padding:0 0 8px;background:linear-gradient(to bottom,transparent 132px,#fff 132px)}
-body.ai-res .hero{padding-bottom:120px}
-@media(max-width:560px){.ais-answer{margin-top:-108px;background:linear-gradient(to bottom,transparent 108px,#fff 108px)}body.ai-res .hero{padding-bottom:112px}}
+.ais-answer{position:relative;z-index:0;margin-top:-108px;padding:0 0 4px;background:linear-gradient(to bottom,transparent 108px,#fff 108px)}
+.hero{padding-bottom:56px}
+body.ai-res .hero{padding-bottom:112px}
 .ais-answer :focus-visible{outline-color:var(--purple)}
 .ais-answer .wrap{max-width:1344px}
 .ais-answer .disc{margin:24px 0 0}
@@ -733,12 +733,11 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 14px 44px rgba(20,0,
 .ais .dd{overscroll-behavior:contain}
 .ais .relgrid{overscroll-behavior-x:contain}
 @media(max-width:600px) and (max-height:700px){body.ai-res .ais h1{display:none}.ais .pull.res{padding-top:10px}}
-@media(max-width:600px){.ais #below{padding-bottom:32px!important}}
 @media(max-width:600px){.ais h1,body.ai-res .ais h1{display:block!important;font-size:min(48px,calc((100vw - 32px)/7.3));line-height:1.25;margin:0}.ais .pull.res{padding-top:16px}}
 body.ai-res .ais .chips{display:flex}
 .ais #stage,.ais #below{max-width:none;margin-left:auto;margin-right:auto}
-.ais #stage{padding-top:44px}
-.ais #below{padding-bottom:56px}
+.ais #stage{padding-top:28px}
+.ais #below{padding:0}
 .ais .thread{grid-template-columns:minmax(0,1fr)}
 .ais .turn,.ais .result,.ais .result>div{min-width:0}
 .ais .bubble{border-radius:8px}
@@ -748,7 +747,7 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 .ais .disc svg{flex:none;width:16px;height:16px;margin-top:1px}
 .ais .relq{margin-top:32px}
 .ais #stage .relwrap{margin-top:32px}
-@media(max-width:600px){body.ai-res .ais h1{font-size:min(48px,calc((100vw - 32px)/7.3))}.ais #stage{padding-top:28px}.ais #below{padding-bottom:32px}.ais .relq,.ais #stage .relwrap{margin-top:24px}}
+@media(max-width:600px){body.ai-res .ais h1{font-size:min(48px,calc((100vw - 32px)/7.3))}.ais #below{padding:0}.ais .relq,.ais #stage .relwrap,.ais .further{margin-top:24px}}
 .ais .ask.searching input::placeholder,.ais .ask.searching:focus-within input::placeholder{color:#6b6b6b!important}
 .ais .ask.searching .clear{display:none!important}
 .ais .go:disabled{opacity:.7;cursor:default}
@@ -774,7 +773,7 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 .ais .acta .btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
 @media(max-width:600px){.ais .acta{flex-direction:column;align-items:flex-start;margin-top:16px;padding-top:16px}.ais .acta p{font-size:14px;line-height:20px}.ais .acta .btn{padding:0 18px;min-height:44px;font-size:15px}}
 /* further reading: a plain text list under the answer card */
-.ais .further{margin-top:28px}
+.ais .further{margin-top:32px}
 .ais .further .relh{margin:0 0 4px}
 .ais .further ul{list-style:none;margin:0;padding:0}
 .ais .further li{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);min-height:52px}
@@ -825,7 +824,6 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 <div class="band cats"><div class="wrap">
 <h2 class="st">Car finance guides for your situation</h2>
 <p class="sub">Every situation is different. Pick the one that sounds most like yours to see the guides people search for most, with plain-English answers on how car finance works for you.</p>
-<nav class="jump" aria-label="Jump to a situation"><a href="#credit">Credit history</a><a href="#work">Work and income</a><a href="#support">Benefits and support</a><a href="#shared">Applying with someone else</a><a href="#life">Age, address and life stage</a><a href="#existing">Existing finance</a></nav>
 <article class="cat" id="credit">
 <a class="hg" href="https://www.carfinance247.co.uk/guide/what-credit-score-is-needed-for-car-finance"><img src="https://www.carfinance247.co.uk/dA/33b74fe5d937df4ebb9b429a2a393e7f/asset/What%20Credit%20Score%20is%20Needed%20for%20Car%20Finance.jpg/800w/jpeg_q/80" width="800" height="520" loading="lazy" alt=""><span class="bd"><h3>What credit score is needed for car finance?</h3><span class="bl">What lenders look at, which scores they accept, and how to improve yours.</span></span></a>
 <div class="ct"><div class="chd"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg></div><h2>Credit history</h2></div><p class="desc">Your credit history is one of the first things lenders check, but a lower score does not always mean a decline. These guides explain what credit score you need, how lenders treat CCJs, defaults, IVAs, DMPs, DROs and bankruptcy, what a soft credit check is, and what to do if you have been refused car finance.</p>
@@ -883,10 +881,10 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 
 <div class="calc-band"><div class="wrap"><section id="calculators"><h2 class="st">Finance calculators</h2><p class="sub">Curious about what your repayments might look like? Use our free calculators to get a clearer picture before you apply.</p>
  <div class="calcs">
-  <a class="calc" href="https://www.carfinance247.co.uk/car-finance-calculator"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Car finance calculator</h3><span>Work out your monthly repayments&nbsp;&rarr;</span></a>
-  <a class="calc" href="https://www.carfinance247.co.uk/refinance-car-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Car refinance calculator</h3><span>See if refinancing could save you money&nbsp;&rarr;</span></a>
-  <a class="calc" href="https://www.carfinance247.co.uk/motorbike-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Motorbike finance calculator</h3><span>Estimate your motorbike finance costs&nbsp;&rarr;</span></a>
-  <a class="calc" href="https://www.carfinance247.co.uk/van-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Van finance calculator</h3><span>Find out what van finance could cost you&nbsp;&rarr;</span></a>
+  <a class="calc" href="https://www.carfinance247.co.uk/car-finance-calculator"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Car finance calculator</h3><span>Work out your repayments&nbsp;&rarr;</span></a>
+  <a class="calc" href="https://www.carfinance247.co.uk/refinance-car-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Car refinance calculator</h3><span>See what you could save&nbsp;&rarr;</span></a>
+  <a class="calc" href="https://www.carfinance247.co.uk/motorbike-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Motorbike finance calculator</h3><span>Estimate your costs&nbsp;&rarr;</span></a>
+  <a class="calc" href="https://www.carfinance247.co.uk/van-finance"><h3><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Van finance calculator</h3><span>See what you could pay&nbsp;&rarr;</span></a>
  </div>
 </section></div></div>
 
