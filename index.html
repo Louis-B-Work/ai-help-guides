@@ -784,6 +784,7 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 .ais .further .rtime{flex:none;margin-left:auto;white-space:nowrap;font-size:14px;color:var(--muted)}
 .ais .further.pop{animation:ais-rise .5s cubic-bezier(.22,.8,.24,1) .15s both}
 @media(max-width:560px){.ais .further li{gap:10px}.ais .further li a{font-size:15px;line-height:22px;padding:13px 0}.ais .further .rtime{font-size:13px}}
+.hero .ais-bar .ai-note{margin:16px auto 0;max-width:560px;font-size:14px;line-height:20px;color:rgba(255,255,255,.88);text-align:center}
 </style></head><body>
 
 
@@ -798,7 +799,7 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
 
 <div class="hero"><div class="hero-bg" aria-hidden="true"></div><div class="wrap">
  <h1>Help &amp; Guides</h1>
- <p class="lead">The AI searches through our guides and summarises the best answers to your question.</p>
+ <p class="lead">Guides and answers on car finance, whatever your credit history, income or circumstances. Ask a question below or browse the guides by situation.</p>
  <div class="ais ais-bar"><div class="searchwrap">
     <label for="q" class="vh">Ask AI</label>
     <form class="ask" id="form" role="search" autocomplete="off">
@@ -811,7 +812,8 @@ body.ai-res .ais .answer,body.ai-res .ais .msg{box-shadow:0 10px 32px rgba(105,5
     <div class="dd" id="dd" role="listbox" aria-label="Search suggestions"></div>
     <div class="warn" id="warn" role="status"></div>
   </div>
-  <div class="chips" id="chips"></div></div>
+  <div class="chips" id="chips"></div>
+  <p class="ai-note">AI searches through our guides and summarises the best answers to your question.</p></div>
 </div></div>
 
 <section class="ais ais-answer" id="ai-answer" aria-label="AI answer" hidden><div class="wrap"><div id="stage" aria-live="polite"></div><div id="below"></div></div></section>
